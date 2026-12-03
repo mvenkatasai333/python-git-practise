@@ -1,16 +1,6 @@
-
-first_name="Venkata sai"
-last_name="Makani"
-Country="India"
-Town="Nellore"
-
-skills=["Sai","ravi"]
-skill=("Sai","ravi")
-
-skills.append("hello")
-
-print(skills)
-
-
-
+list=["sai","hello","hello","hello1"]
+result= tuple(list)
+result1=set(result)
+print(result1)
+print(result)
 
